@@ -314,7 +314,7 @@ body{
 
 <script src="content.js"></script>
 <script>
-(() => {
+const startDeck = () => {
   /* ------------------------------------------------------------------
      CONTENT — one entry per station, in order. Two kinds:
        event      = a real job: client, he:[light line, bold line], optional logo:'…' (image src), body, place, year
@@ -825,6 +825,37 @@ body{
     if (e.key === 'ArrowDown' || e.key === 'PageDown' || (e.key === ' ' && !e.shiftKey)){ e.preventDefault(); go(1); }
     else if (e.key === 'ArrowUp' || e.key === 'PageUp' || (e.key === ' ' && e.shiftKey)){ e.preventDefault(); go(-1); }
   });
+};
+
+/* The texts and which stations show come straight from the deck the editor saved in Drive,
+   so a save shows on the next page load. Media come from the built files in content.js
+   (a new clip appears once the build has encoded it). If Drive does not answer in time,
+   the copy in content.js is used. */
+(() => {
+  const BRIDGE = 'https://script.google.com/macros/s/AKfycbzJk_3_shw6WZ_YB0Q6ifWN1RvMhU8s_fXExFSJ24vySuQEKb6C_y_eKrxB4VFFG-7dqw/exec';
+  let started = false;
+  const go = deck => {
+    if (started) return;
+    started = true;
+    if (deck) window.DECK = deck;
+    startDeck();
+    if (document.readyState === 'complete') setTimeout(() => dispatchEvent(new Event('resize')), 0);  // re-measure once, as the load event already passed
+  };
+  const built = Object.fromEntries((window.DECK || []).map(s => [s.id, s]));
+  const merge = saved => saved.map(st => {
+    const s = Object.assign({}, st), b = built[s.id];
+    if (s.mediaRemoved) delete s.media;
+    else if (b && b.media){ s.media = b.media; if (!s.arLocked && b.ar) s.ar = b.ar; }
+    delete s.mediaRemoved;
+    return s;
+  });
+  const timer = setTimeout(() => go(null), 4000);
+  let ctl = null;
+  try { ctl = new AbortController(); setTimeout(() => ctl.abort(), 4000); } catch (e) {}
+  fetch(BRIDGE + '?action=deck&t=' + Date.now(), ctl ? {signal: ctl.signal} : undefined)
+    .then(r => r.json())
+    .then(j => { clearTimeout(timer); go(Array.isArray(j && j.deck) && j.deck.length ? merge(j.deck) : null); })
+    .catch(() => { clearTimeout(timer); go(null); });
 })();
 </script>
 </body>
