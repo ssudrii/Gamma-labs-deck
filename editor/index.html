@@ -212,7 +212,7 @@ async function call(action, params = {}, body){
   return j;
 }
 
-let S = [], LIVE = {}, cur = 0, dirty = false;
+let S = [], LIVE = {}, cur = 0, dirty = false, BASE = null;   // BASE: the deck in Drive as this window last loaded or saved it
 function status(msg, cls = ''){ const el = $('#status'); el.textContent = msg; el.className = 'status ' + cls; }
 function touch(){ dirty = true; document.body.classList.add('dirty'); status('יש שינויים שלא פורסמו'); }
 addEventListener('beforeunload', e => { if (dirty){ e.preventDefault(); e.returnValue = ''; } });
@@ -466,12 +466,17 @@ $('#btnSite').onclick = () => window.open(SITE, '_blank');
 $('#btnPublish').onclick = async () => {
   const b = $('#btnPublish'); b.disabled = true; status('שומר בדרייב…');
   try {
-    const r = await call('save', {}, {deck:S});
+    // never overwrite a newer save from another window or device without asking
+    const now = await call('deck');
+    if (BASE !== null && JSON.stringify(now.deck) !== BASE &&
+        !confirm('המצגת בדרייב נשמרה בינתיים מחלון או ממכשיר אחר.\nלשמור בכל זאת ולדרוס אותה?\n(ביטול = לא לשמור. אפשר לרענן את העמוד כדי לטעון את הגרסה העדכנית)')){
+      status('לא נשמר: יש גרסה חדשה יותר בדרייב. רענן את העמוד', 'bad'); b.disabled = false; return;
+    }
+    await call('save', {}, {deck:S});
+    BASE = JSON.stringify(S);
     dirty = false; document.body.classList.remove('dirty');
     const pend = S.filter(s => mediaState(s).kind === 'pending').length;
-    status(r.build === 'started'
-      ? `נשמר ✓ האתר מתעדכן עכשיו${pend ? ` (${pend} קבצים לעיבוד)` : ''}, כמה דקות`
-      : `נשמר ✓ האתר מתעדכן לבד תוך כדקה${pend ? ` (סרטונים: עוד כמה דקות לעיבוד)` : ''}`, 'ok');
+    status(`נשמר ✓ הטקסטים והתחנות המוסתרות כבר באתר (רענן אותו)${pend ? `. סרטונים חדשים: עוד כמה דקות` : ''}`, 'ok');
   } catch(e){ status('השמירה נכשלה: ' + e.message, 'bad'); }
   b.disabled = false;
 };
@@ -484,6 +489,7 @@ async function start(){
     const [d, live] = await Promise.all([call('deck'), liveDeck()]);
     LIVE = Object.fromEntries(live.map(s => [s.id, s]));
     S = d.deck || live.map(s => ({...s}));
+    BASE = d.deck ? JSON.stringify(d.deck) : null;
     renderAll();
     status(d.deck ? 'מחובר לדרייב ✓' : 'מחובר לדרייב ✓ (נטען מהאתר; השמירה הראשונה תיצור את הקובץ בדרייב)', 'ok');
     setInterval(async () => {   // pick up built media while the editor is open
