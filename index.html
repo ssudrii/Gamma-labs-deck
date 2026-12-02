@@ -312,7 +312,8 @@ body{
   <path class="runner" id="p-runner" clip-path="url(#clip-runner)"/>
 </svg>
 
-<script src="content.js"></script>
+<!-- content.js is fetched fresh on every visit, so a save in the editor never hides behind a cached copy -->
+<script>document.write('<script src="content.js?t=' + Date.now() + '"><\/script>');</script>
 <script>
 (() => {
   /* ------------------------------------------------------------------
