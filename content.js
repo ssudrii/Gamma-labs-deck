@@ -31,21 +31,6 @@ window.DECK = [
     }
   },
   {
-    "id": "station02",
-    "hidden": false,
-    "kind": "event",
-    "client": "עובדי המדינה ",
-    "he": [
-      "מצדיעים",
-      "לכוחות הביטחון"
-    ],
-    "lx": 38,
-    "side": "l",
-    "mode": "hug",
-    "ar": 1.6,
-    "body": "פיתוח ובימוי מעטפת תוכן מלאה לאירוע, משלב הסרטים והפריסטים ועד לתוכן החי על המסכים והחוויה הבימתית כולה."
-  },
-  {
     "id": "kkl",
     "hidden": false,
     "kind": "event",
@@ -103,29 +88,32 @@ window.DECK = [
     }
   },
   {
-    "id": "laylalavan25",
-    "hidden": true,
-    "kind": "event",
-    "client": "לילה לבן",
+    "id": "laylalavan26",
+    "hidden": false,
+    "en": "Interactive Installation",
     "he": [
-      "לילה לבן",
-      "2025"
+      "מיצג אינטרקטיבי",
+      "לילה לבן תל אביב"
     ],
-    "year": 2025,
-    "lx": 50,
-    "side": "r",
-    "mode": "far",
-    "ar": 1.78,
+    "lx": 38,
+    "side": "l",
+    "mode": "hug",
+    "ar": 0.75,
+    "project": "לילה לבן 2026",
+    "year": 2026,
     "media": {
       "type": "video",
-      "src": "media/laylalavan25.mp4",
-      "poster": "media/laylalavan25.jpg"
+      "src": "media/laylalavan26.mp4",
+      "poster": "media/laylalavan26.jpg"
     },
-    "body": "מיפוי חזית של בניין שלם במרכז תל אביב, עם תוכן שנבנה לכל חלון ולכל קיר.",
+    "body": "מיצג אינטרקטיבי המשלב בינה מלאכותית, הקרנה בעזרת מיפוי אדריכלי, אנימציה תלת מימדית ועיבןד תמןנה בזמן אמת. עבודה שמגיבה למי שעומד מולה. התנועה, המגע והקול של הקהל הם חומר הגלם.",
     "source": {
-      "path": "_NotPartys/Layla Lavan/20250828_223856.mp4",
+      "path": "_NotPartys/Layla Lavan 26/20260625_231535.mp4",
       "rotate": 0
-    }
+    },
+    "kind": "event",
+    "place": "תל אביב",
+    "client": "עיריית תל אביב"
   },
   {
     "id": "discont",
@@ -157,184 +145,6 @@ window.DECK = [
       "poster": "media/discont-cb5d42d5.jpg",
       "from": "1dwRJCZlJhZ7cecuGWMGuWpUB4wUQZo4R|0|0|12"
     }
-  },
-  {
-    "id": "malon",
-    "hidden": true,
-    "kind": "event",
-    "client": "Malon Pere",
-    "he": [
-      "מסיבה",
-      "בין העצים"
-    ],
-    "year": 2026,
-    "lx": 62,
-    "side": "r",
-    "mode": "hug",
-    "ar": 0.75,
-    "media": {
-      "type": "video",
-      "src": "media/malon.mp4",
-      "poster": "media/malon.jpg"
-    },
-    "body": "הקרנה על עצים חיים. העלווה הופכת למסך והגן כולו לרחבה.",
-    "source": {
-      "path": "_NotPartys/Malon Pere/20260601_005640.mp4",
-      "rotate": 0
-    }
-  },
-  {
-    "id": "kipa",
-    "hidden": false,
-    "kind": "event",
-    "client": "Kippa ",
-    "he": [
-      "חוויה אימרסיבית",
-      "מיפוי 360 על מבנה כיפתי"
-    ],
-    "year": 2026,
-    "lx": 50,
-    "side": "l",
-    "mode": "hug",
-    "ar": 0.75,
-    "media": {
-      "type": "video",
-      "src": "media/kipa.mp4",
-      "poster": "media/kipa.jpg"
-    },
-    "source": {
-      "path": "_NotPartys/Kipa Dome/20260705_214837.mp4",
-      "rotate": 0
-    },
-    "body": "בעזרת ריבוי מקרנים, מיפוי 360 לחוויה עוטפת ייחודית."
-  },
-  {
-    "id": "kadoori",
-    "hidden": true,
-    "kind": "event",
-    "client": "כדורי",
-    "he": [
-      "מופע",
-      "על הבמה"
-    ],
-    "place": "כדורי",
-    "year": 2026,
-    "lx": 50,
-    "side": "r",
-    "mode": "far",
-    "ar": 1.78,
-    "media": {
-      "type": "video",
-      "src": "media/kadoori.mp4",
-      "poster": "media/kadoori.jpg"
-    },
-    "source": {
-      "path": "_NotPartys/Kadoori/20260617_203123.mp4",
-      "rotate": 0
-    }
-  },
-  {
-    "id": "wedding",
-    "hidden": false,
-    "kind": "event",
-    "client": "",
-    "he": [
-      "",
-      "מיפוי אדריכלי "
-    ],
-    "year": 2024,
-    "lx": 38,
-    "side": "l",
-    "mode": "hug",
-    "ar": 0.75,
-    "media": {
-      "type": "video",
-      "src": "media/wedding.mp4",
-      "poster": "media/wedding.jpg"
-    },
-    "source": null,
-    "place": "",
-    "body": "מיפוי אדריכלי בעזרת מקרנים, בניית מודל, אנימציה ושפה גרפית מותאמת בדיוק מירבי למבנה, ובהתאם לאופי האירוע."
-  },
-  {
-    "id": "wildhorses",
-    "hidden": true,
-    "kind": "event",
-    "client": "Wild Horses Festival",
-    "he": [
-      "פסטיבל",
-      "באוסטרליה"
-    ],
-    "place": "אוסטרליה",
-    "year": 2026,
-    "lx": 62,
-    "side": "r",
-    "mode": "hug",
-    "ar": 1.33,
-    "media": {
-      "type": "image",
-      "src": "media/wildhorses.jpg"
-    },
-    "source": null
-  },
-  {
-    "id": "teder",
-    "hidden": false,
-    "en": "Projection Mapping",
-    "he": [
-      "מיפוי אדריכלי",
-      "Summit Conference "
-    ],
-    "lx": 50,
-    "side": "r",
-    "mode": "far",
-    "ar": 0.75,
-    "project": "תדר",
-    "year": 2025,
-    "body": "אירוע סאמיט שהתקיים בתדר, מיפוי, יצירת תוכן, ובניית קונספט בעזרת Projection Mapping ",
-    "source": {
-      "driveId": "1Ll3_qLtBQX_4iKU61vGoBhYEY1YRebJB",
-      "name": "20250507_230753.mp4",
-      "type": "video",
-      "rotate": 0,
-      "start": 0,
-      "length": 12
-    },
-    "kind": "event",
-    "place": "תדר",
-    "media": {
-      "type": "video",
-      "src": "media/teder.mp4",
-      "poster": "media/teder.jpg"
-    }
-  },
-  {
-    "id": "laylalavan26",
-    "hidden": false,
-    "en": "Interactive Installation",
-    "he": [
-      "מיצג אינטרקטיבי",
-      "לילה לבן תל אביב"
-    ],
-    "lx": 38,
-    "side": "l",
-    "mode": "hug",
-    "ar": 0.75,
-    "project": "לילה לבן 2026",
-    "year": 2026,
-    "media": {
-      "type": "video",
-      "src": "media/laylalavan26.mp4",
-      "poster": "media/laylalavan26.jpg"
-    },
-    "body": "מיצג אינטרקטיבי המשלב בינה מלאכותית, הקרנה בעזרת מיפוי אדריכלי, אנימציה תלת מימדית ועיבןד תמןנה בזמן אמת. עבודה שמגיבה למי שעומד מולה. התנועה, המגע והקול של הקהל הם חומר הגלם.",
-    "source": {
-      "path": "_NotPartys/Layla Lavan 26/20260625_231535.mp4",
-      "rotate": 0
-    },
-    "kind": "event",
-    "place": "תל אביב",
-    "client": "עיריית תל אביב"
   },
   {
     "id": "leaves",
@@ -369,47 +179,192 @@ window.DECK = [
     }
   },
   {
-    "id": "station15",
-    "hidden": true,
-    "en": "Generative AI Film",
+    "id": "station02",
+    "hidden": false,
+    "kind": "event",
+    "client": "עובדי המדינה ",
     "he": [
-      "קולנוע",
-      "גנרטיבי"
+      "מצדיעים",
+      "לכוחות הביטחון"
     ],
-    "lx": 50,
+    "lx": 38,
     "side": "l",
     "mode": "hug",
-    "ar": 1,
-    "body": "תהליכי AI בבימוי מלא, מהתסריט ועד הפריים הסופי."
+    "ar": 1.6,
+    "body": "פיתוח ובימוי מעטפת תוכן מלאה לאירוע, משלב הסרטים והפריסטים ועד לתוכן החי על המסכים והחוויה הבימתית כולה."
   },
   {
-    "id": "matana",
+    "id": "metalpress",
     "hidden": false,
-    "en": "",
+    "en": "Touch Interface",
     "he": [
-      "מיפוי אורגני",
-      "מיפוי הרים אבסטרקטי"
+      "ממשק ",
+      "כנס בנייה ותשתיות"
+    ],
+    "lx": 38,
+    "side": "l",
+    "mode": "hug",
+    "ar": 0.75,
+    "project": "MetalPress",
+    "client": "MetalPress",
+    "year": 2025,
+    "media": {
+      "type": "video",
+      "src": "media/metalpress.mp4",
+      "poster": "media/metalpress.jpg"
+    },
+    "body": "עמדות ומסכים אינטראקטיביים לכנס תשתיות, פיתוח ממשק לכנס, איסוף לידים והזמנת המבקרים לחוויה אינטרקטיבית בביתן, בשילוב עם מיפוי ותוכן למסכים עוטפים לחוויה כוללת בביתן. ",
+    "source": {
+      "path": "_NotPartys/MetalPress/20251126_102901.mp4",
+      "rotate": 0
+    },
+    "kind": "event",
+    "place": "גני התערוכה "
+  },
+  {
+    "id": "lucid",
+    "hidden": false,
+    "en": "Experience Design",
+    "he": [
+      "חוויה אינטרקטיבית",
+      "תערוכת Lucid Dream"
+    ],
+    "lx": 62,
+    "side": "r",
+    "mode": "hug",
+    "ar": 0.75,
+    "project": "Lucid Dreams",
+    "year": 2025,
+    "body": "מיצג אינטרקטיבי בתערוכת Lucid Dream ביפו, \nמערה בתוך עולם תת קרקעי, המגיבה לתנועה ומאפשרת לצופה לקחת חלק בתערוכה. ",
+    "source": {
+      "driveId": "1WoZeWGhWkl20eiCUrcWR_zxVbdJKxcZ4",
+      "name": "20250426_160252.mp4",
+      "type": "video",
+      "rotate": 0,
+      "start": 0,
+      "length": 12
+    },
+    "kind": "event",
+    "place": "יפו העתיקה",
+    "media": {
+      "type": "video",
+      "src": "media/lucid-577fd632.mp4",
+      "poster": "media/lucid-577fd632.jpg",
+      "from": "1WoZeWGhWkl20eiCUrcWR_zxVbdJKxcZ4|0|0|12"
+    }
+  },
+  {
+    "id": "wedding",
+    "hidden": false,
+    "kind": "event",
+    "client": "",
+    "he": [
+      "",
+      "מיפוי אדריכלי "
+    ],
+    "year": 2024,
+    "lx": 38,
+    "side": "l",
+    "mode": "hug",
+    "ar": 0.75,
+    "source": {
+      "driveId": "17LOScjZVVF0Lszel5cbl8Vl-0Z87hzar",
+      "name": "VID_20240913_015519.mp4",
+      "type": "video",
+      "rotate": 0,
+      "start": 0,
+      "length": 12
+    },
+    "place": "",
+    "body": "מיפוי אדריכלי בעזרת מקרנים, בניית מודל, אנימציה ושפה גרפית מותאמת בדיוק מירבי למבנה, ובהתאם לאופי האירוע.",
+    "media": {
+      "type": "video",
+      "src": "media/wedding-913ebae0.mp4",
+      "poster": "media/wedding-913ebae0.jpg",
+      "from": "17LOScjZVVF0Lszel5cbl8Vl-0Z87hzar|0|0|12"
+    }
+  },
+  {
+    "id": "soho",
+    "hidden": false,
+    "en": "Sound × Image",
+    "he": [
+      "צליל",
+      "ותמונה"
+    ],
+    "lx": 50,
+    "side": "r",
+    "mode": "hug",
+    "ar": 0.75,
+    "project": "Soho House",
+    "year": 2026,
+    "media": {
+      "type": "video",
+      "src": "media/soho.mp4",
+      "poster": "media/soho.jpg"
+    },
+    "body": "תדר שהופך לצורה. דפוסי קימטיקה שנולדים ישירות מהסאונד.",
+    "source": {
+      "path": "_NotPartys/Soho House/20260522_022651.mp4",
+      "rotate": 0
+    }
+  },
+  {
+    "id": "teder",
+    "hidden": false,
+    "en": "Projection Mapping",
+    "he": [
+      "מיפוי אדריכלי",
+      "Summit Conference "
     ],
     "lx": 50,
     "side": "r",
     "mode": "far",
     "ar": 0.75,
-    "project": "",
+    "project": "תדר",
     "year": 2025,
-    "body": "מיפוי בעזרת מקרנים, רכס הרים באירוע יוקרתי במדבר, תוכן אבסטרקטי העוטף את האירוע ומעניק תחושה ייחודית וחוויה בלתי נשכחת.",
+    "body": "אירוע סאמיט שהתקיים בתדר, מיפוי, יצירת תוכן, ובניית קונספט בעזרת Projection Mapping ",
     "source": {
-      "driveId": "1mAOoVcj1AgXp5vphZBma9pvMh1SMIAa6",
-      "name": "20251226_210333.jpg",
-      "type": "image",
+      "driveId": "1Ll3_qLtBQX_4iKU61vGoBhYEY1YRebJB",
+      "name": "20250507_230753.mp4",
+      "type": "video",
       "rotate": 0,
       "start": 0,
-      "length": 0
+      "length": 12
     },
+    "kind": "event",
+    "place": "תדר",
     "media": {
       "type": "video",
-      "src": "media/matana.mp4",
-      "poster": "media/matana.jpg"
+      "src": "media/teder-4c091a8d.mp4",
+      "poster": "media/teder-4c091a8d.jpg",
+      "from": "1Ll3_qLtBQX_4iKU61vGoBhYEY1YRebJB|0|0|12"
     }
+  },
+  {
+    "id": "kipa",
+    "hidden": false,
+    "kind": "event",
+    "client": "Kippa ",
+    "he": [
+      "חוויה אימרסיבית",
+      "מיפוי 360 על מבנה כיפתי"
+    ],
+    "year": 2026,
+    "lx": 50,
+    "side": "l",
+    "mode": "hug",
+    "ar": 0.75,
+    "media": {
+      "type": "video",
+      "src": "media/kipa.mp4",
+      "poster": "media/kipa.jpg"
+    },
+    "source": {
+      "path": "_NotPartys/Kipa Dome/20260705_214837.mp4",
+      "rotate": 0
+    },
+    "body": "בעזרת ריבוי מקרנים, מיפוי 360 לחוויה עוטפת ייחודית."
   },
   {
     "id": "kesem",
@@ -439,93 +394,149 @@ window.DECK = [
     "place": "ירושלים",
     "media": {
       "type": "video",
-      "src": "media/kesem.mp4",
-      "poster": "media/kesem.jpg"
+      "src": "media/kesem-1bd25b91.mp4",
+      "poster": "media/kesem-1bd25b91.jpg",
+      "from": "1yvaoD0PES3Oh19AhtbCMulQ7HCBZ94My|0|0|4"
     }
   },
   {
-    "id": "lucid",
+    "id": "matana",
     "hidden": false,
-    "en": "Experience Design",
+    "en": "",
     "he": [
-      "חוויה אינטרקטיבית",
-      "תערוכת Lucid Dream"
-    ],
-    "lx": 62,
-    "side": "r",
-    "mode": "hug",
-    "ar": 1.78,
-    "project": "Lucid Dreams",
-    "year": 2025,
-    "body": "מיצג אינטרקטיבי בתערוכת Lucid Dream ביפו, \nמערה בתוך עולם תת קרקעי, המגיבה לתנועה ומאפשרת לצופה לקחת חלק בתערוכה. ",
-    "source": {
-      "driveId": "1WoZeWGhWkl20eiCUrcWR_zxVbdJKxcZ4",
-      "name": "20250426_160252.mp4",
-      "type": "video",
-      "rotate": 0,
-      "start": 0,
-      "length": 12
-    },
-    "kind": "event",
-    "place": "יפו העתיקה",
-    "media": {
-      "type": "video",
-      "src": "media/lucid.mp4",
-      "poster": "media/lucid.jpg"
-    }
-  },
-  {
-    "id": "soho",
-    "hidden": false,
-    "en": "Sound × Image",
-    "he": [
-      "צליל",
-      "ותמונה"
+      "מיפוי אורגני",
+      "מיפוי הרים אבסטרקטי"
     ],
     "lx": 50,
     "side": "r",
-    "mode": "hug",
-    "ar": 0.75,
-    "project": "Soho House",
-    "year": 2026,
+    "mode": "far",
+    "ar": 1.78,
+    "project": "",
+    "year": 2025,
+    "body": "מיפוי בעזרת מקרנים, רכס הרים באירוע יוקרתי במדבר, תוכן אבסטרקטי העוטף את האירוע ומעניק תחושה ייחודית וחוויה בלתי נשכחת.",
+    "source": {
+      "driveId": "1mAOoVcj1AgXp5vphZBma9pvMh1SMIAa6",
+      "name": "20251226_210333.jpg",
+      "type": "image",
+      "rotate": 0,
+      "start": 0,
+      "length": 0
+    },
+    "media": {
+      "type": "image",
+      "src": "media/matana-5d8f97fb.jpg",
+      "from": "1mAOoVcj1AgXp5vphZBma9pvMh1SMIAa6|0|0|12"
+    }
+  },
+  {
+    "id": "laylalavan25",
+    "hidden": true,
+    "kind": "event",
+    "client": "לילה לבן",
+    "he": [
+      "לילה לבן",
+      "2025"
+    ],
+    "year": 2025,
+    "lx": 50,
+    "side": "r",
+    "mode": "far",
+    "ar": 1.78,
     "media": {
       "type": "video",
-      "src": "media/soho.mp4",
-      "poster": "media/soho.jpg"
+      "src": "media/laylalavan25.mp4",
+      "poster": "media/laylalavan25.jpg"
     },
-    "body": "תדר שהופך לצורה. דפוסי קימטיקה שנולדים ישירות מהסאונד.",
+    "body": "מיפוי חזית של בניין שלם במרכז תל אביב, עם תוכן שנבנה לכל חלון ולכל קיר.",
     "source": {
-      "path": "_NotPartys/Soho House/20260522_022651.mp4",
+      "path": "_NotPartys/Layla Lavan/20250828_223856.mp4",
       "rotate": 0
     }
   },
   {
-    "id": "metalpress",
-    "hidden": false,
-    "en": "Touch Interface",
+    "id": "kadoori",
+    "hidden": true,
+    "kind": "event",
+    "client": "כדורי",
     "he": [
-      "ממשק ",
-      "כנס בנייה ותשתיות"
+      "מופע",
+      "על הבמה"
     ],
-    "lx": 38,
-    "side": "l",
-    "mode": "hug",
-    "ar": 0.75,
-    "project": "MetalPress",
-    "client": "MetalPress",
-    "year": 2025,
+    "place": "כדורי",
+    "year": 2026,
+    "lx": 50,
+    "side": "r",
+    "mode": "far",
+    "ar": 1.78,
     "media": {
       "type": "video",
-      "src": "media/metalpress.mp4",
-      "poster": "media/metalpress.jpg"
+      "src": "media/kadoori.mp4",
+      "poster": "media/kadoori.jpg"
     },
-    "body": "עמדות ומסכים אינטראקטיביים לכנס תשתיות, פיתוח ממשק לכנס, איסוף לידים והזמנת המבקרים לחוויה אינטרקטיבית בביתן, בשילוב עם מיפוי ותוכן למסכים עוטפים לחוויה כוללת בביתן. ",
     "source": {
-      "path": "_NotPartys/MetalPress/20251126_102901.mp4",
+      "path": "_NotPartys/Kadoori/20260617_203123.mp4",
       "rotate": 0
-    },
+    }
+  },
+  {
+    "id": "malon",
+    "hidden": true,
     "kind": "event",
-    "place": "גני התערוכה "
+    "client": "Malon Pere",
+    "he": [
+      "מסיבה",
+      "בין העצים"
+    ],
+    "year": 2026,
+    "lx": 62,
+    "side": "r",
+    "mode": "hug",
+    "ar": 0.75,
+    "media": {
+      "type": "video",
+      "src": "media/malon.mp4",
+      "poster": "media/malon.jpg"
+    },
+    "body": "הקרנה על עצים חיים. העלווה הופכת למסך והגן כולו לרחבה.",
+    "source": {
+      "path": "_NotPartys/Malon Pere/20260601_005640.mp4",
+      "rotate": 0
+    }
+  },
+  {
+    "id": "wildhorses",
+    "hidden": true,
+    "kind": "event",
+    "client": "Wild Horses Festival",
+    "he": [
+      "פסטיבל",
+      "באוסטרליה"
+    ],
+    "place": "אוסטרליה",
+    "year": 2026,
+    "lx": 62,
+    "side": "r",
+    "mode": "hug",
+    "ar": 1.33,
+    "media": {
+      "type": "image",
+      "src": "media/wildhorses.jpg"
+    },
+    "source": null
+  },
+  {
+    "id": "station15",
+    "hidden": true,
+    "en": "Generative AI Film",
+    "he": [
+      "קולנוע",
+      "גנרטיבי"
+    ],
+    "lx": 50,
+    "side": "l",
+    "mode": "hug",
+    "ar": 1,
+    "body": "תהליכי AI בבימוי מלא, מהתסריט ועד הפריים הסופי."
   },
   {
     "id": "station21",
